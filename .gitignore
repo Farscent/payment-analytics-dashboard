@@ -1,0 +1,17 @@
+# Generated data, local configuration, and credentials
+.env
+.env.*
+!.env.example
+exports/
+data/
+*.csv
+*.xlsx
+*.parquet
+*.pem
+*.key
+*.pbix
+*.twb
+*.twbx
+__pycache__/
+.venv/
+.DS_Store
